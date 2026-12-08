@@ -1,6 +1,0 @@
-description: "Shared root namespace for INCITS specifications."
-homepage: "https://rule.codes"
-readme:
-  family: E
-embedded-target: INCITS
-class: standard
