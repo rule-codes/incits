@@ -1,10 +1,12 @@
 # incits
 
+Not affiliated with, endorsed by or certified by INCITS.
+
 Shared root namespace for INCITS specifications.
 
 Class: standard.
 
-Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €2,000 a year.
 
 ## Install
 
