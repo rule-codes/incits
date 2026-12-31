@@ -3,7 +3,7 @@
 import PackageDescription
 
 let package = Package(
-    name: "incits",
+    name: "incits-publications",
     platforms: [
         .macOS(.v27),
         .iOS(.v27),
